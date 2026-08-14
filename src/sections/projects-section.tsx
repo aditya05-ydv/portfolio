@@ -7,6 +7,18 @@ export default function ProjectsSection() {
     
     const projects = [
         {
+             title: "mess management system",
+            description: "Empowering GGSIPU hostelers with a transparent, real-time meal rating and feedback platform",
+            image: "/public/assets/mess_me.png",
+            link: "https://www.ipumess.me/",
+        },
+        {
+             title: "ipu result portal",
+            description: "A fast, interactive portal for GGSIPU students to check results, calculate CGPA/SGPA, and visualize academic performance analytics.",
+            image: "/public/assets/ipu_mess.png",
+            link: "https://ipu-score-frontend.vercel.app/",
+        },
+        {
             title: "Chat App",
             description: "Chat in real time",
             image: "/assets/chat-app.png",
@@ -17,6 +29,24 @@ export default function ProjectsSection() {
             description: "Increase or decrease planet speed",
             image: "/assets/3d-solar.png",
             link: "https://3d-solor.vercel.app/",
+        },
+        {
+            title: "Tuition Website",
+            description: "Online tuition platform",
+            image: "/assets/tuiton.png",
+            link: "https://tuition-website-wf9j.vercel.app/",
+        },
+        {
+            title: "News API",
+            description: "Stay updated with latest news",
+            image: "/assets/news-api.png",
+            link: "https://news-api-khaki-ten.vercel.app/",
+        },
+        {
+            title: "Language Translator",
+            description: "Translate text between languages",
+            image: "/assets/laguage translate.png",
+            link: "https://lang-converter.vercel.app/",
         },
         {
             title: "Calculator",
@@ -31,12 +61,6 @@ export default function ProjectsSection() {
             link: "https://to-do-app-qkzs.vercel.app/",
         },
         {
-            title: "Language Translator",
-            description: "Translate text between languages",
-            image: "/assets/laguage translate.png",
-            link: "https://lang-converter.vercel.app/",
-        },
-        {
             title: "QR Generator",
             description: "Generate QR codes easily",
             image: "/assets/QR-generator.png",
@@ -48,18 +72,7 @@ export default function ProjectsSection() {
             image: "/assets/ev.png",
             link: "https://ev-web-98q3.vercel.app/",
         },
-        {
-            title: "News API",
-            description: "Stay updated with latest news",
-            image: "/assets/news-api.png",
-            link: "https://news-api-khaki-ten.vercel.app/",
-        },
-        {
-            title: "Tuition Website",
-            description: "Online tuition platform",
-            image: "/assets/tuiton.png",
-            link: "https://tuition-website-wf9j.vercel.app/",
-        },
+        
         {
             title: "NGO Website",
             description: "Non-profit organization site",

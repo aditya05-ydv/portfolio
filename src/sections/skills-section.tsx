@@ -2,21 +2,25 @@ import Section from "../components/section";
 
 export default function SkillsSection() {
     const skills = [
-        "React.js",
-        "Next.js",
-        "Tailwind CSS",
-        "TypeScript",
-        "Node.js",
-        "PostgreSQL",
-        "MySQL",
-        "Git",
-        "HTML",
-        "CSS",
+        "C++",
+        "data structures and algorithms",
         "JavaScript",
+        "SQL",
+        "Node.js",
         "Express.js",
-        "MongoDB",
         "REST APIs",
-        "Vercel",
+        "MySQL",
+        "MongoDB",
+        "React.js",
+        "HTML5",
+        "CSS3",
+        "Tailwind CSS",
+        "Git",
+        "GitHub",
+        "VS Code",
+        "Web Scraping",
+        "Responsive Web Development",
+        "UI/UX Implementation",
     ];
 
     return (

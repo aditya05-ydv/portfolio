@@ -3,6 +3,17 @@ import Section from "../components/section";
 export default function ExperienceSection() {
     const experience = [
         {
+            title: "Full Stack Developer Intern",
+            company: "Synthera Robotics Private Limited",
+            location: "Delhi (Hybrid)",
+            start: "Jun 2026",
+            end: "Aug 2026",
+            description: [
+                "Architected a full-stack e-commerce platform featuring product catalog with pricing, real-time appointment/slot booking, and Razorpay payment integration.",
+                "Independently designed and shipped the company's 6+ page landing site from Figma designs, serving as the live public-facing site while the full-stack product remained in development.",
+            ],
+        },
+        {
             title: "Full-Stack Developer (MERN)",
             company: " Mittal Alliance",
             location: "Remote",
@@ -44,4 +55,3 @@ export default function ExperienceSection() {
         </Section>
     );
 }
-
