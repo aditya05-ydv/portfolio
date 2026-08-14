@@ -9,13 +9,13 @@ export default function ProjectsSection() {
         {
              title: "mess management system",
             description: "Empowering GGSIPU hostelers with a transparent, real-time meal rating and feedback platform",
-            image: "/public/assets/mess_me.png",
+            image: "/assets/mess_me.png",
             link: "https://www.ipumess.me/",
         },
         {
              title: "ipu result portal",
             description: "A fast, interactive portal for GGSIPU students to check results, calculate CGPA/SGPA, and visualize academic performance analytics.",
-            image: "/public/assets/ipu_mess.png",
+            image: "/assets/ipu_mess.png",
             link: "https://ipu-score-frontend.vercel.app/",
         },
         {

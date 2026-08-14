@@ -50,7 +50,7 @@ export default function HeroSection() {
                Full Stack Developer (MERN) 
             </p>
             <div className="mt-6 relative">
-                <a href="/public/aditya_ydv_resume_12_08.pdf" target="_blank" rel="noopener noreferrer" className="group inline-flex bg-indigo-600 hover:bg-indigo-700 text-white px-7 py-2.5 rounded-lg">
+                <a href="/aditya_ydv_resume_12_08.pdf" target="_blank" rel="noopener noreferrer" className="group inline-flex bg-indigo-600 hover:bg-indigo-700 text-white px-7 py-2.5 rounded-lg">
                     Resume
                     <ArrowRightIcon className="group-hover:translate-x-0.5 transition ml-1 size-5 inline-flex" />
                 </a>
