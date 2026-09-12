@@ -5,6 +5,7 @@ export default function SkillsSection() {
         "C++",
         "data structures and algorithms",
         "JavaScript",
+        "TypeScript",
         "SQL",
         "Node.js",
         "Express.js",

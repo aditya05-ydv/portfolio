@@ -13,17 +13,6 @@ export default function ExperienceSection() {
                 "Independently designed and shipped the company's 6+ page landing site from Figma designs, serving as the live public-facing site while the full-stack product remained in development.",
             ],
         },
-        {
-            title: "Full-Stack Developer (MERN)",
-            company: " Mittal Alliance",
-            location: "Remote",
-            start: " 2nd july 2025 ",
-            end: "13th August 2025",
-            description: [
-                "Contributed to a full-stack web application by building responsive React interfaces and integrating backend APIs with secure login and authorization.",
-                "Focused on clean architecture, performance optimization, and seamless user experience across devices.",
-            ],
-        },
      
     ];
 
