@@ -13,6 +13,13 @@ export default function ProjectsSection() {
             link: "https://www.ipumess.me/",
         },
         {
+             title: "dhadhor-ai",
+            description: "Dhadhor-AI is an AI-powered platform for automated student viva assessments and feedback",
+            image: "/assets/dha-ai.png",
+            link: "https://dhadhor-ai-frontend.vercel.app/",
+        },
+
+        {
              title: "ipu result portal",
             description: "A fast, interactive portal for GGSIPU students to check results, calculate CGPA/SGPA, and visualize academic performance analytics.",
             image: "/assets/ipu_mess.png",
